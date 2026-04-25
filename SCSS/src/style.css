@@ -1,0 +1,377 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Geist:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+}
+
+footer {
+  width: 100%;
+  padding: 50px;
+  padding-top: 104px;
+}
+footer img {
+  width: 126px;
+  height: 16px;
+}
+footer .footer-top {
+  display: flex;
+  justify-content: space-between;
+  margin: 64px;
+  padding-top: 64px;
+  border-top: 0.1px solid rgb(46, 46, 46);
+}
+footer .footer-top .search input {
+  border: none;
+}
+footer .footer-top .world a {
+  text-decoration: none;
+  color: black;
+  font-size: 13px;
+}
+footer .footer-top .world ul {
+  list-style-type: none;
+}
+footer .footer-copy {
+  padding-bottom: 60px;
+}
+footer .footer-copy a {
+  color: rgb(8, 4, 4);
+}
+footer .footer-copy p {
+  font-size: 10px;
+  color: rgb(8, 4, 4);
+}
+footer .footer-bottom {
+  display: flex;
+  justify-content: space-between;
+}
+footer .footer-bottom .footer-left button {
+  width: 127px;
+  height: 19px;
+  font-size: 12px;
+  background-color: white;
+  border: 0;
+}
+footer .footer-bottom .footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+footer .footer-bottom .footer-right ul {
+  display: flex;
+  list-style-type: none;
+  gap: 20px;
+}
+footer .footer-bottom .footer-right ul a {
+  color: black;
+  text-decoration: none;
+}
+footer .footer-bottom .footer-right .terms {
+  display: flex;
+  gap: 10px;
+}
+
+header {
+  width: 100%;
+  height: 64px;
+  background-color: rgba(71, 71, 71, 0.5);
+  display: flex;
+  gap: 565px;
+  justify-content: space-around;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  position: fixed;
+}
+header img {
+  width: 137px;
+  height: 63px;
+}
+header i {
+  color: white;
+  font-size: 20px;
+}
+header .buttons {
+  display: flex;
+  gap: 20px;
+}
+header .buttons .btn1 {
+  width: 106px;
+  height: 40px;
+  color: white;
+  background-color: rgb(52, 52, 52);
+}
+header .buttons .btn1 :hover {
+  color: white;
+}
+header .buttons .btn2 {
+  width: 89px;
+  height: 40px;
+  color: white;
+  background-color: rgb(54, 53, 53);
+}
+header .buttons .btn2 :hover {
+  color: white;
+}
+
+#first {
+  width: 100%;
+  height: 100%;
+}
+#first .blok {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 100px;
+}
+#first .blok .explore {
+  width: 150px;
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+#first .blok .explore a {
+  text-decoration: none;
+  color: rgb(6, 67, 47);
+}
+#first .blok .buttons {
+  display: flex;
+  gap: 20px;
+}
+#first .blok .buttons .configure {
+  width: 150px;
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(70, 70, 70);
+}
+#first .blok .buttons .configure a {
+  text-decoration: none;
+  color: white;
+}
+#first .blok .buttons .explore {
+  width: 150px;
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+#first .blok .buttons .explore a {
+  text-decoration: none;
+  color: rgb(5, 96, 66);
+}
+#first .video {
+  width: 100%;
+  height: 100%;
+}
+
+#hero-section {
+  width: 100%;
+}
+#hero-section .video {
+  width: 100%;
+  height: 100%;
+}
+#hero-section .blok {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#hero-section .buttons {
+  display: flex;
+  gap: 20px;
+}
+#hero-section .explore {
+  width: 150px;
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+#hero-section .explore a {
+  text-decoration: none;
+  color: rgb(5, 96, 66);
+}
+#hero-section .configure {
+  width: 150px;
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(70, 70, 70);
+}
+#hero-section .configure a {
+  text-decoration: none;
+  color: white;
+}
+
+#pre {
+  width: 100%;
+  display: flex;
+}
+#pre .left {
+  width: 50%;
+  height: 427px;
+  background-image: url(/SCSS/img/astonmartinPreowned.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+#pre .left h5 {
+  padding: 20px;
+  color: white;
+}
+#pre .left .exp {
+  padding-top: 280px;
+  padding-left: 20px;
+  color: white;
+}
+#pre .left .exp a {
+  color: white;
+  text-decoration: none;
+}
+#pre .right {
+  width: 50%;
+  height: 427px;
+  position: relative;
+}
+#pre .right .txt {
+  position: absolute;
+  color: white;
+  padding: 20px;
+}
+#pre .right .txt .exp {
+  padding-top: 280px;
+}
+#pre .right .txt .exp a {
+  text-decoration: none;
+  color: white;
+}
+#pre .right video {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#tom {
+  width: 100%;
+  padding-bottom: 96px;
+}
+#tom .stories {
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#tom .stories .all {
+  width: 157px;
+  height: 56px;
+  background-color: #00665e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#tom .stories .all a {
+  text-decoration: none;
+  color: white;
+}
+#tom .item {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+#tom .item .stor {
+  width: 453px;
+  height: 460px;
+  padding-left: 40px;
+}
+#tom .item .stor p {
+  padding-top: 10px;
+  color: #00665e;
+}
+#tom .item .stor .card {
+  width: 453px;
+  height: 340px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+#tom .item .stor .card img {
+  width: 453px;
+  height: 340px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 15px;
+  transition: 0.5s ease-in-out;
+}
+#tom .item .stor .card img:hover {
+  transform: scale(1.2);
+}
+
+#news {
+  width: 100%;
+}
+#news .drivers {
+  padding-top: 20px;
+  padding-left: 120px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+#news .drivers .cars {
+  width: 557px;
+  height: 690px;
+  display: flex;
+  flex-direction: column;
+}
+#news .drivers .cars .dr {
+  width: 557px;
+  height: 557px;
+  overflow: hidden;
+}
+#news .drivers .cars .dr img {
+  width: 557px;
+  height: 557px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: 0.5s ease-in-out;
+}
+#news .drivers .cars .dr img:hover {
+  transform: scale(1.2);
+}
+#news .drivers .cars .caption {
+  padding-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+#news .drivers .cars .caption .knop a {
+  text-decoration: none;
+  color: black;
+}
+#news .allnews {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#news .allnews h5 {
+  padding: 20px;
+}
+#news .allnews .seeall {
+  padding-right: 20px;
+}
+#news .allnews .seeall i {
+  color: black;
+}
+#news .allnews .seeall a {
+  text-decoration: none;
+  color: black;
+}/*# sourceMappingURL=style.css.map */
